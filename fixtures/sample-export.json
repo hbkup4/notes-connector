@@ -1,0 +1,76 @@
+{
+  "exported_at": "2026-09-02T12:00:00Z",
+  "owner_email": "student@university.edu",
+  "owner_name": "Student",
+  "events": [
+    {
+      "id": "evt-sample-03",
+      "title": "Three-statement model: linking the statements",
+      "collection": "Sample course",
+      "course": "Sample course",
+      "professor": "Instructor",
+      "created_at": "2026-08-28T14:00:00Z",
+      "updated_at": "2026-08-29T16:20:00Z",
+      "view_url": "https://app.genio.co/events/evt-sample-03",
+      "duration_seconds": 3120,
+      "tags": ["modeling", "lecture"],
+      "notes": "Blue + yellow cells are inputs. Black formulas stay on-sheet. Green is a cross-sheet link. Start the grid at B2. Drive every number off the Assumptions tab.",
+      "outline": "1. Income statement feeds net income to retained earnings.\n2. Balance sheet must balance: cash is the plug after the cash flow statement.\n3. Cash flow statement reconciles beginning cash to ending cash.\n4. Circularities appear when interest depends on average debt.",
+      "study_notes": "Cue: What is the cash plug?\nNotes: Ending cash on the cash flow statement becomes cash on the balance sheet.\nSummary: Link IS → RE, BS identity, CFS roll-forward. Never hardcode a driver inside a formula.",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "start_ms": 12000,
+          "text": "Every forecast has to live on the assumptions tab. If you type 0.03 next to revenue growth on the income statement, you will not be able to audit the model."
+        },
+        {
+          "speaker": "Professor",
+          "start_ms": 88000,
+          "text": "Net income after dividends flows to retained earnings. That is the only legitimate link from the income statement into equity."
+        },
+        {
+          "speaker": "Student",
+          "start_ms": 140000,
+          "text": "If cash is the plug, do we still forecast a cash minimum?"
+        },
+        {
+          "speaker": "Professor",
+          "start_ms": 148000,
+          "text": "Yes. Set a cash minimum on assumptions. If the plug would go below that, the revolver draws."
+        }
+      ],
+      "labels": [
+        { "type": "important", "timestamp_ms": 88000, "note": "IS to RE is the equity link" }
+      ],
+      "action_items": [
+        {
+          "id": "a1",
+          "text": "Rebuild the cash roll-forward so ending cash equals the balance sheet cash line",
+          "timestamp_ms": 148000
+        }
+      ]
+    },
+    {
+      "id": "evt-office-hours-01",
+      "title": "Office hours: DCF mid-year convention",
+      "collection": "Sample course",
+      "course": "Sample course",
+      "professor": "Instructor",
+      "created_at": "2026-09-01T18:00:00Z",
+      "updated_at": "2026-09-01T19:10:00Z",
+      "view_url": "https://app.genio.co/events/evt-office-hours-01",
+      "duration_seconds": 2100,
+      "tags": ["office-hours", "dcf"],
+      "notes": "Mid-year convention discounts year-1 FCFF by 0.5, not 1. Use it when cash flows through the year, not on December 31.",
+      "outline": "Mid-year vs year-end discounting. WACC stays the same. Only the exponent on (1+WACC) changes.",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "start_ms": 30000,
+          "text": "If cash arrives evenly through the year, discount year one at point five, year two at one point five, and so on."
+        }
+      ],
+      "action_items": []
+    }
+  ]
+}
